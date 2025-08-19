@@ -44,12 +44,12 @@ const HeroSection = () => {
         </h1>
         
         {/* Subtitle */}
-        <p className="text-xl md:text-2xl font-light mb-4 text-amber-100 tracking-wide">
+        <p className="text-lg sm:text-xl md:text-2xl font-light mb-4 text-amber-100 tracking-wide">
           {personalInfo.title}
         </p>
         
         {/* Tagline */}
-        <p className="text-lg md:text-xl mb-12 text-gray-300 max-w-2xl mx-auto font-light italic">
+        <p className="text-base sm:text-lg md:text-xl mb-12 text-gray-300 max-w-2xl mx-auto font-light italic px-4">
           "{personalInfo.tagline}"
         </p>
         
