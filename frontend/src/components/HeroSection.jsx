@@ -34,11 +34,11 @@ const HeroSection = () => {
         </div>
         
         {/* Main Title */}
-        <h1 className="text-6xl md:text-8xl font-bold mb-6 leading-none">
-          <span className="block font-serif tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-orange-300">
+        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-8xl font-bold mb-6 leading-none">
+          <span className="block font-serif tracking-wide sm:tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-amber-200 to-orange-300">
             SUMIT
           </span>
-          <span className="block font-serif tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-orange-300 to-amber-400">
+          <span className="block font-serif tracking-wide sm:tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-orange-300 to-amber-400">
             KUMBHKARN
           </span>
         </h1>
